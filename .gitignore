@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build output
+dist/
+build/
+*.js
+*.js.map
+!scripts/**/*.js
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Downloads
+downloads/
+*.pdf
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Debug files
+debug_response.txt
+debug_*.txt
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Metadata exports (optional - uncomment if you don't want to track these)
+# documents_metadata.json
+# documents_metadata.csv
+# failed_downloads.json
